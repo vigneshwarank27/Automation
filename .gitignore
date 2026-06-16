@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+reports/
+screenshots/
+logs/
+*.webm
+*.zip
+*.log
+.env
+.playwright/
+ms-playwright/
+playwright-browsers/
+node_modules/
+Automation/

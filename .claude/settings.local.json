@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version; python -m pytest --version 2>&1)",
+      "PowerShell(py *)",
+      "PowerShell($env:PATH -split \";\" | Where-Object { $_ -match \"python|conda|miniforge|miniconda|pyenv|venv\" -or \\(Test-Path \"$_\\\\python.exe\" -ErrorAction SilentlyContinue\\) } | Select-Object -First 10)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Vignesh\\\\\" -Directory -ErrorAction SilentlyContinue | Select-Object Name; Get-ChildItem \"C:\\\\\" -Directory -ErrorAction SilentlyContinue | Where-Object {$_.Name -match \"python|conda|venv|miniconda|miniforge|pyenv\"} | Select-Object Name)",
+      "PowerShell(& \"C:\\\\Users\\\\Vignesh\\\\anaconda3\\\\python.exe\" --version 2>&1; & \"C:\\\\Users\\\\Vignesh\\\\anaconda3\\\\Scripts\\\\pytest.exe\" --version 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\Vignesh\\\\anaconda3\\\\python.exe\" -m pip show playwright pytest-playwright 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\Vignesh\\\\anaconda3\\\\Scripts\\\\conda.exe\" env list 2>&1)",
+      "PowerShell(& \"C:\\\\ProgramData\\\\anaconda3\\\\python.exe\" -m pip show playwright pytest-playwright 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\Vignesh\\\\anaconda3\\\\python.exe\" -m playwright install chromium 2>&1)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}
